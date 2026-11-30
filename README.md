@@ -10,8 +10,8 @@ I build and maintain WordPress plugins, themes, and security documentation. My p
 
 ## Security and operations
 
-- **[Require Email 2FA](https://github.com/dknauss/Require-Email-2FA)**: mandatory two-factor authentication for every WordPress user, with an emailed-code floor and per-role exclusions.
-- **[Two-Factor Enrollment](https://github.com/dknauss/two-factor-enrollment)**: enrols users in the Two Factor plugin during login.
+- **[Require Email 2FA](https://github.com/newlocalmedia/Require-Email-2FA)**: mandatory two-factor authentication for every WordPress user, with an emailed-code floor and per-role exclusions.
+- **[Two-Factor Enrollment](https://github.com/newlocalmedia/two-factor-enrollment)**: enrols users in the Two Factor plugin during login.
 - **[WordPress Security Hardening Guide](https://github.com/newlocalmedia/wp-security-hardening-guide)** and **[Benchmark](https://github.com/newlocalmedia/wp-security-benchmark)**: architecture, threat mitigation, and prescriptive hardening controls.
 - **[WordPress Runbook Template](https://github.com/newlocalmedia/wordpress-runbook-template)**: production procedures for deployment, maintenance, backup, incident response, and recovery.
 
