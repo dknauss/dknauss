@@ -1,22 +1,21 @@
 # Dan Knauss
 
-I build and maintain WordPress plugins, themes, and security documentation. My plugins live with [New Local Media](https://github.com/newlocalmedia), and you can install them from WordPress.org.
+I build and maintain WordPress plugins, themes, and technical documentation — often with a focus on security hardening. My plugins live with [New Local Media](https://github.com/newlocalmedia), and you can install three of them from WordPress.org via any WordPress site's auto-installer.
 
-## WordPress plugins
+## WordPress plugins and themes also available at [wordpress.org](https://wordpress.org/)
 
-- **[Maestro](https://github.com/newlocalmedia/Maestro)**: hide admin menu items per user role, rename and reorder them, and swap their icons, right on the menu itself. [On WordPress.org](https://wordpress.org/plugins/maestro-menu-editor/)
-- **[Borges Bibliography Builder](https://github.com/newlocalmedia/Borges)**: correct bibliographies in APA, Chicago, MLA, and six more styles. Paste a DOI or citation, and Borges formats, sorts, and links it. [On WordPress.org](https://wordpress.org/plugins/borges-bibliography-builder/)
-- **[Keel](https://github.com/newlocalmedia/Keel)**: 47 sane WordPress defaults on one screen, plus a warning and a one-click fix when your WordPress version is vulnerable. [On WordPress.org](https://wordpress.org/plugins/keel-defaults/)
+- **[Maestro: The Inline Admin Menu Editor](https://github.com/newlocalmedia/Maestro)**: Hide WordPress admin menu items per user role, rename and reorder them, and swap their icons, right on the menu itself. [On WordPress.org](https://wordpress.org/plugins/maestro-menu-editor/)
+- **[Borges: The Bibliography Builder](https://github.com/newlocalmedia/Borges)**: With a single block, create flawless bibliographies in APA, Chicago, MLA, and six more international reference styles. Paste a DOI or citation, and Borges automatically formats, sorts, and links it. Create inline citations, use footnotes/endnotes, and manage reference lists across multisite networks with WP-CLI. [On WordPress.org](https://wordpress.org/plugins/borges-bibliography-builder/)
+- **[Keel: Default Settings and Controls](https://github.com/newlocalmedia/Keel)**: Surface and set 47 missing WordPress defaults for security, performance, and UX enhancements — all on a single screen. Keel provides rich diagnostic feedback in Site Health so you know exactly what your site is actually doing. Keel warns you and provides a one-click fix when WordPress core is vulnerable or your older branch is eligible for a backported security update. Set and verify all your auto-update policies. [On WordPress.org](https://wordpress.org/plugins/keel-defaults/)
+- **[Dirtbag](https://github.com/dknauss/Dirtbag)**: A lean block theme built for tinkering and self-education.
 
-## Security and operations
+## Security and operations — only on GitHub
 
-- **[Require Email 2FA](https://github.com/newlocalmedia/Require-Email-2FA)**: mandatory two-factor authentication for every WordPress user, with an emailed-code floor and per-role exclusions.
+- **[Require Email 2FA](https://github.com/newlocalmedia/Require-Email-2FA)**: Make two-factor authentication mandatory for every WordPress user, with an emailed-code floor and per-role exclusions.
 - **[Two-Factor Enrollment](https://github.com/newlocalmedia/two-factor-enrollment)**: enrols users in the Two Factor plugin during login.
 - **[WordPress Security Hardening Guide](https://github.com/newlocalmedia/wp-security-hardening-guide)** and **[Benchmark](https://github.com/newlocalmedia/wp-security-benchmark)**: architecture, threat mitigation, and prescriptive hardening controls.
 - **[WordPress Runbook Template](https://github.com/newlocalmedia/wordpress-runbook-template)**: production procedures for deployment, maintenance, backup, incident response, and recovery.
 
-## Themes
+## My writing: 
 
-- **[Dirtbag](https://github.com/dknauss/Dirtbag)**: a lean block theme built for tinkering and self-education.
-
-Writing: [Bad Sector](https://badsector.blog), [CMT Blog](https://cmt.blog), and [more](https://dan.knauss.ca).
+- [Bad Sector](https://badsector.blog) and more at [dan.knauss.ca](https://dan.knauss.ca).
