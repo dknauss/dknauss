@@ -1,6 +1,6 @@
 # Dan Knauss
 
-I build and maintain WordPress plugins, themes, and technical documentation — often with a focus on security hardening. My plugins live with [New Local Media](https://github.com/newlocalmedia), and you can install three of them from WordPress.org via any WordPress site's auto-installer.
+Among other things, I build and maintain WordPress plugins, themes, and technical documentation — often with a focus on security hardening. You'll find the most polished work under [New Local Media](https://github.com/newlocalmedia), and you can install some of them from WordPress.org via any WordPress site's auto-installer. 
 
 ## WordPress plugins and themes also available at [wordpress.org](https://wordpress.org/)
 
