@@ -1,6 +1,6 @@
 # Dan Knauss
 
-Among other things, I build and maintain WordPress plugins, themes, and technical documentation — often with a focus on security hardening. You'll find the most polished work under [New Local Media](https://github.com/newlocalmedia), and you can install some of them from WordPress.org via any WordPress site's auto-installer. 
+Among other things, I build and maintain WordPress plugins, themes, and technical documentation — often with a focus on security hardening. You’ll find the most polished work under [New Local Media](https://github.com/newlocalmedia), and you can install some of them from WordPress.org via any WordPress site's auto-installer. 
 
 ## WordPress plugins and themes also available at wp.org
 
@@ -16,6 +16,26 @@ Among other things, I build and maintain WordPress plugins, themes, and technica
 - **[WordPress Security Hardening Guide](https://github.com/newlocalmedia/wp-security-hardening-guide)** and **[Benchmark](https://github.com/newlocalmedia/wp-security-benchmark)**: architecture, threat mitigation, and prescriptive hardening controls.
 - **[WordPress Runbook Template](https://github.com/newlocalmedia/wordpress-runbook-template)**: production procedures for deployment, maintenance, backup, incident response, and recovery.
 
-## Blogging about WordPress and other things: 
+## Authorship and attribution
 
-- [Bad Sector](https://badsector.blog) and more at [dan.knauss.ca](https://dan.knauss.ca).
+- **[Author Identity](https://github.com/dknauss/author-identity)**: research, plus the Byline Feed plugin. It takes authors from core WordPress, Co-Authors Plus, PublishPress Authors, or Human Made’s Authorship and publishes them as structured Byline metadata in RSS, Atom, and JSON Feed, in JSON-LD, and in link previews.
+- **[First Person](https://github.com/dknauss/first-person-byline)**: shows a post’s byline only when the post speaks in the first person, so readers know who “I” is. It checks the prose each time a post is saved, with an Automatic, Always, or Never choice in the editor sidebar.
+
+Both work the same whether a person writes in the WordPress admin or an AI agent publishes through the REST API. First Person decides when the post is saved, however it’s saved, and Byline Feed reads the same author data either way, so attribution stays right in feeds, search, and link previews.
+
+## Neuromuscular disease genetics research
+
+Tools I build for [CMT.blog](https://cmt.blog), where I write about living with Charcot-Marie-Tooth disease:
+
+- **[Open CMT Gene Table](https://cmt.blog/cmt-gene-table/)**: an open, downloadable table of the genes linked to CMT and related inherited neuropathies, with each gene’s ClinGen evidence rating, subtype names, and links to GeneReviews, OMIM, and PanelApp. Updated monthly and archived at [Zenodo](https://doi.org/10.5281/zenodo.23371750). [Source](https://github.com/dknauss/cmt-gene-table)
+- **[Research Watch](https://cmt.blog/research-watch/)**: a searchable feed of new CMT research papers and clinical-trial updates, collected from Europe PMC and ClinicalTrials.gov and summarized by hand before anything is published.
+
+## Writing
+
+- [Bad Sector](https://badsector.blog)
+- [CMT.blog](https://cmt.blog)
+- [Counterfoil](https://counterfoil.org)
+- [Distant Early](https://distantearly.com)
+- [Maintenance Art](https://maintenance.art)
+- [Marginalia](https://m.arginalia.com)
+- More at [dan.knauss.ca](https://dan.knauss.ca)
