@@ -16,6 +16,6 @@ Among other things, I build and maintain WordPress plugins, themes, and technica
 - **[WordPress Security Hardening Guide](https://github.com/newlocalmedia/wp-security-hardening-guide)** and **[Benchmark](https://github.com/newlocalmedia/wp-security-benchmark)**: architecture, threat mitigation, and prescriptive hardening controls.
 - **[WordPress Runbook Template](https://github.com/newlocalmedia/wordpress-runbook-template)**: production procedures for deployment, maintenance, backup, incident response, and recovery.
 
-## My writing: 
+## Blogging about WordPress and other things: 
 
 - [Bad Sector](https://badsector.blog) and more at [dan.knauss.ca](https://dan.knauss.ca).
