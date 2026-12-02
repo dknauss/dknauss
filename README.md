@@ -25,7 +25,7 @@ Among other things, I build and maintain WordPress plugins, themes, and technica
 
 Tools I built and maintain for [CMT.blog](https://cmt.blog), where I write about Charcot-Marie-Tooth (CMT) and sensorimotor neuromuscular diseases:
 
-- **[Open CMT Gene Table](https://cmt.blog/cmt-gene-table/)**: An open, downloadable table of the genes linked to CMT and related inherited neuropathies, with each gene’s ClinGen evidence rating, subtype names, and links to GeneReviews, OMIM, and PanelApp. Updated monthly and archived at [Zenodo](https://doi.org/10.5281/zenodo.23371750). [Source](https://github.com/dknauss/cmt-gene-table)
+- **[Open CMT Gene Table](https://cmt.blog/cmt-gene-table/)**: An open, downloadable table of the genes linked to CMT and related inherited neuropathies, with each gene’s ClinGen evidence rating, subtype names, and links to GeneReviews, OMIM, and PanelApp. Updated monthly and archived at [Zenodo](https://doi.org/10.5281/zenodo.23371750). ([GitHub Source](https://github.com/dknauss/cmt-gene-table))
 - **[Research Watch](https://cmt.blog/research-watch/)**: A searchable feed of new CMT research papers and clinical-trial updates, collected from Europe PMC and ClinicalTrials.gov and summarized by hand before anything is published.
 
 ## Writing
