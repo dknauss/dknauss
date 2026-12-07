@@ -27,6 +27,7 @@ Tools I built and maintain for [CMT.blog](https://cmt.blog), where I write about
 
 - **[Open CMT Gene Table](https://cmt.blog/cmt-gene-table/)**: An open, downloadable table of the genes linked to CMT and related inherited neuropathies, with each gene’s ClinGen evidence rating, subtype names, and links to GeneReviews, OMIM, and PanelApp. Updated monthly and archived at [Zenodo](https://doi.org/10.5281/zenodo.23371750). ([GitHub Source](https://github.com/dknauss/cmt-gene-table))
 - **[Research Watch](https://cmt.blog/research-watch/)**: A searchable feed of new CMT research papers and clinical-trial updates, collected from Europe PMC and ClinicalTrials.gov and summarized by hand before anything is published.
+- **[Trial Watch](https://cmt.blog/tag/trial-watch/)**: A periodic roundup of CMT clinical trials: what’s recruiting, what’s been paused or ended, and why. It’s checked against ClinicalTrials.gov, Canada’s clinical trial search portal, and the EU’s trial register (CTIS).
 
 ## Writing
 
